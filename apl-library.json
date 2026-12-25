@@ -1,0 +1,20 @@
+{
+  "name": "DeepExperimentManager",
+  "package": "DeepExperimentManager",
+  "version": "1.0.0",
+  "title": "مكتبة DeepExperimentManager للغة APL",
+  "description": "مكتبة DeepExperimentManager للغة APL. كلمات عربية للغة APL تلف حزمة DeepExperimentManager.",
+  "entry": "DeepExperimentManager_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "DeepExperimentManager"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "DeepExperimentManager"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-DeepExperimentManager"
+}
